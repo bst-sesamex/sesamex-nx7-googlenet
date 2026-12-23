@@ -1,0 +1,4 @@
+# Asset paths are relative to conversion/assets/; size is in bytes.
+# path size sha256
+pt/googlenet-1378be20.pth 52147035 1378be20a8e875cf1568b8a71654e704449655e34711a959a38b04fb34905cef
+onnx/googlenet_224_static_b1.onnx 26503863 5cd288c2b37ad2c4417414ddbe032431ea4e9373914c7745f1da99bb06ee54d6
